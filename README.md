@@ -1,17 +1,18 @@
-# project_a
+# Aspen Travel App
 
-A new Flutter project.
+A Flutter travel app UI built from a Figma design as part of my mobile development coursework.
 
-## Getting Started
+## Features
+- Explore screen with featured destinations
+- Popular places section
+- Hotel/accommodation listings
+- Clean navigation between screens
 
-This project is a starting point for a Flutter application.
+## Tech Used
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+This project was built by converting an existing Figma design into a
+working Flutter UI, focusing on layout, widgets, and screen structure.
+Figma Link: https://www.figma.com/design/nzmjADESridv7llKbzz5Ei/Aspen-Travel-App-Exploration--Mobile-App-Design--Community---Copy-?node-id=0-11&t=7ypklQXlzqRziVty-0
