@@ -7,7 +7,7 @@ A Flutter travel app UI built from a Figma design as part of my mobile developme
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/c5f43464-8d5f-4d6e-a07c-0e6ec4003b41" width="200"/></td>
-    <td><img src="screenshots/screen2.png" width="200"/></td>
+    <td><img src="https://github.com/user-attachments/assets/f4f359e9-19fa-4f64-8a90-89715059a17a" width="200"/></td>
   </tr>
 </table>
 
