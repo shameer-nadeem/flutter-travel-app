@@ -2,6 +2,15 @@
 
 A Flutter travel app UI built from a Figma design as part of my mobile development coursework.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="screenshots/screen1.png" width="200"/></td>
+    <td><img src="screenshots/screen2.png" width="200"/></td>
+  </tr>
+</table>
+
 ## Features
 - Explore screen with featured destinations
 - Popular places section
